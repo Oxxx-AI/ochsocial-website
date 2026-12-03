@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   if (window.__osChat) return; window.__osChat = true;
-  var WA = 'https://wa.me/4915679359801?text=' + encodeURIComponent('Hi ochsocial Team! Ich komme vom Chat auf eurer Website und habe eine Frage.');
+  var WA = 'https://wa.me/491624932082?text=' + encodeURIComponent('Hi ochsocial Team! Ich komme vom Chat auf eurer Website und habe eine Frage.');
   var ZAP = 'https://hooks.zapier.com/hooks/catch/10002468/4u71cgp/';
   var CRM = 'https://n8n.srv1286795.hstgr.cloud/webhook/crm-lead';
   var thema = 'Allgemein';

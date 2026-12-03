@@ -6,7 +6,7 @@
 
   /* ---------- WhatsApp Konfiguration ----------
      TODO: Echte Nummer eintragen (internationales Format ohne +, z.B. 4915112345678) */
-  var WHATSAPP_NUMBER = '4915679359801';
+  var WHATSAPP_NUMBER = '491624932082';
   var WHATSAPP_TEXT = 'Hi ochsocial Team! Ich interessiere mich f\u00fcr euer Meta Ads Management und m\u00f6chte mehr erfahren. K\u00f6nnen wir sprechen?';
 
   document.querySelectorAll('[data-whatsapp]').forEach(function (el) {
@@ -139,7 +139,7 @@
     if(!m && zeigen){
       m=document.createElement('p'); m.className='lead-fehler'; m.setAttribute('role','alert');
       m.style.cssText='color:#B42328;background:#FDECEC;border-radius:8px;padding:10px 14px;font-size:.9rem;font-weight:700;line-height:1.5;margin-top:12px;text-align:left';
-      m.innerHTML='Das hat leider nicht geklappt. Bitte versuche es noch einmal oder schreib uns direkt per <a href="https://wa.me/4915679359801" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">WhatsApp</a>.';
+      m.innerHTML='Das hat leider nicht geklappt. Bitte versuche es noch einmal oder schreib uns direkt per <a href="https://wa.me/491624932082" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">WhatsApp</a>.';
       btn.parentNode.insertBefore(m, btn.nextSibling);
     }
     if(m) m.style.display=zeigen?'block':'none';
